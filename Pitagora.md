@@ -1,0 +1,21 @@
+Prima documentazione
+# Titolo 1
+## Titolo 2
+### Titolo 3
+
+| col1 | col2 | col3 |
+--- | --- | ---
+| col1 text | col2 text | col3 text |
+
+| colore 1 | colore 2 | colore 3 |
+--- | --- | ---
+| Bianco | Blu | Giallo |
+--- | --- | ---
+| Bianco | Blu | Giallo |
+--- | --- | ---
+--- | --- | ---
+
+| Bianco | Blu |
+--- | --- | ---
+
+
