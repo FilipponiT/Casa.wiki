@@ -17,6 +17,12 @@ Prima documentazione
 
 ![](https://github.com/FilipponiT/Casa/blob/main/Github.jpg)
 
+| A | B | C |
+--- | --- | ---
+| 1 text | 1 text | 3 text |
+
+
+
 
 
 
